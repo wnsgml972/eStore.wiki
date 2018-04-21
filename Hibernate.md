@@ -18,9 +18,11 @@
      - Mapping class 정의
 
  2. SessionFactory
-     - Close를 시켜줘야 하지만 스프링을 사용할 경우 우리가 해줄 필요가 없음
+     - Session은 Close(flush)를 시켜줘야 하지만 spring을 사용할 경우 우리가 해줄 필요가 없음
 
      - 즉 spring을 사용하지 않고 hibernate만 사용할 경우 close도 다 시켜야 됨
+
+     - Thread safe (Single Ton)
 
  3. Session
      - 응용 프로그램과 데이터베이스 간의 "대화"를 나타냅니다. 
