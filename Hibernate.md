@@ -36,14 +36,20 @@
 ### 사용 법  
  1. Maven Dependency required for Hibernate and Spring MVC integration
      - spring-orm
+
      - hibernate-core (라이브러리)
+
  2. Spring Bean Configuration (dao-context.xml)
      - dataSource Bean
+
      - sessionFactory Bean
+
      - transactionManager Bean
+
  3. Entity Bean (with annotation)
      - Using Annotations <br />
        ex) @Entity(객체에),  (변수에 ->) @Id, @GenerateValue, @Transient, @Column
+
  4. DAO layer
      - Using Annotations <br />
        ex) @Repository, @Transactional
