@@ -20,4 +20,5 @@
  2. servlet-context.xml에서 원래 매핑해주던 bean을 지우고 TilesViewResolver, (2) TilesConfigurer 2가지 beans 선언
  3. Define page 선언 (layout.jsp)
  4. Tiles definition .xml 파일 생성
- 5. 각각의 Attribute 생성
+ 5. 각각의 Attribute 생성 ex) header, footer, navigation
+
