@@ -1,4 +1,4 @@
-## Validator
+## Hibernate Validator
 
 ### 사용 법
  1. pom.xml에 hibernate.validator (라이브러리 다운)
